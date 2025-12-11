@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_primary">#F0F0F7</color>
+    <color name="disabled_button">#D1D1D1</color>
+    <color name="disabled_text_button">#A1A1A1</color>
+    <color name="enabled_button">#34C759</color>
+</resources>
